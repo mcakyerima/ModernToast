@@ -30,7 +30,7 @@
  * });
  * ```
  *
- * @author SentMe Development Team
+ * @author Mohammed Kaka
  * @version 1.0.0
  */
 
@@ -495,3 +495,4 @@ const styles = StyleSheet.create({
 });
 
 export default ModernToast;
+
